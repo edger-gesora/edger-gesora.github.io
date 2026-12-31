@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Edger Onserio Gesora | Software Engineering Portfolio</title>
+  <title>Edger Onserio Gesora | Full-Stack Software Engineer</title>
   <style>
     * {
       box-sizing: border-box;
@@ -113,7 +113,7 @@
       border-bottom: 2px solid #e5e7eb;
     }
 
-    .project-card {
+    .card {
       background-color: #ffffff;
       border: 1px solid #e5e7eb;
       border-radius: 10px;
@@ -121,10 +121,16 @@
       margin-bottom: 1rem;
     }
 
-    .project-card h3 {
+    .card h3 {
       font-size: 1.1rem;
       color: #111827;
-      margin-bottom: 0.35rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-bottom: 0.5rem;
     }
 
     .tech {
@@ -157,13 +163,6 @@
       text-decoration: underline;
     }
 
-    .skills-box {
-      background-color: #ffffff;
-      border: 1px solid #e5e7eb;
-      border-radius: 10px;
-      padding: 1.25rem;
-    }
-
     .skills-list {
       display: flex;
       flex-wrap: wrap;
@@ -193,7 +192,7 @@
     <!-- Header -->
     <header>
       <h1>Edger Onserio Gesora</h1>
-      <p class="subtitle">Full-Stack Software Engineering Student &bull; Moringa School, Nairobi</p>
+      <p class="subtitle">Full-Stack Software Engineer &bull; Moringa School Graduate, Nairobi</p>
       <p class="contact-info">
         Nairobi, Kenya &bull;
         <a href="mailto:egee.edger@gmail.com">egee.edger@gmail.com</a> &bull;
@@ -214,7 +213,7 @@
     <section>
       <h2>Featured Projects</h2>
 
-      <article class="project-card">
+      <article class="card">
         <h3>Bajeti Bora — Analytics &amp; Tracking Dashboard</h3>
         <p class="tech">React &bull; Tailwind CSS &bull; ERD Schema Design &bull; Technical Docs</p>
         <p>
@@ -229,7 +228,7 @@
         <a class="card-link" href="https://github.com/edger-gesora/bajeti-bora" target="_blank" rel="noopener">View Repository &rarr;</a>
       </article>
 
-      <article class="project-card">
+      <article class="card">
         <h3>Inventory Management REST API &amp; CLI</h3>
         <p class="tech">Python &bull; Flask &bull; SQLite &bull; SQLAlchemy &bull; REST API</p>
         <p>
@@ -243,7 +242,7 @@
         <a class="card-link" href="https://github.com/edger-gesora/inventory-api-cli" target="_blank" rel="noopener">View Repository &rarr;</a>
       </article>
 
-      <article class="project-card">
+      <article class="card">
         <h3>LibraCLI — Role-Based Management System</h3>
         <p class="tech">Python &bull; RBAC &bull; Pytest &bull; Agile Team (4)</p>
         <p>
@@ -256,22 +255,35 @@
         </p>
         <a class="card-link" href="https://github.com/edger-gesora/libra-cli" target="_blank" rel="noopener">View Repository &rarr;</a>
       </article>
+    </section>
 
-      <article class="project-card">
-        <h3>E-Commerce Administrator Portal</h3>
-        <p class="tech">React &bull; Inline Editing &bull; Search &amp; Filtering &bull; Vitest</p>
+    <!-- Education -->
+    <section>
+      <h2>Education</h2>
+
+      <article class="card">
+        <h3>Software Engineering — Moringa School</h3>
+        <p class="meta">Nairobi, Kenya &bull; 7-Month Program &bull; Graduated 2026</p>
         <p>
-          Built product catalog management, inline edit forms, and dynamic search/filtering
-          components in a 4-person team, covered with Vitest unit tests.
+          Completed intensive full-stack software engineering training covering Python, Flask,
+          JavaScript, React, SQL, RESTful APIs, Git workflows, and automated testing.
         </p>
-        <a class="card-link" href="https://github.com/edger-gesora/admin-portal" target="_blank" rel="noopener">View Repository &rarr;</a>
+      </article>
+
+      <article class="card">
+        <h3>Information Communication Technology (ICT) — Railway Training Institute (RTI)</h3>
+        <p class="meta">Nairobi, Kenya &bull; 2023 &ndash; 2025</p>
+        <p>
+          Completed three years of ICT coursework building a strong foundation in systems,
+          databases, networking, and computer operations.
+        </p>
       </article>
     </section>
 
     <!-- Skills -->
     <section>
       <h2>Skills &amp; Tools</h2>
-      <div class="skills-box">
+      <div class="card">
         <ul class="skills-list">
           <li>Python</li>
           <li>Flask</li>
@@ -290,7 +302,7 @@
     </section>
 
     <footer>
-      <p>&copy; 2026 Edger Onserio Gesora &bull; Built for GitHub Pages</p>
+      <p>&copy; 2026 Edger Onserio Gesora</p>
     </footer>
   </div>
 </body>
